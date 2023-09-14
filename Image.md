@@ -27,11 +27,11 @@ console.timeEnd('=== 이미지 업로드 ===');
 >
 ```jsx
 console.time('=== 이미지 업로드 ===');
-const results = await Promise.all(
-	productInfoInput.files.map(async file => {
+await Promise.all(
+	productInfoInput.files.map(async (file, index) => {
 		try {
 			const result = await uploadFile({ variables: { file } });
-			return result.data?.uploadFile.url;
+			newFileRealUrls[index] = result.data?.uploadFile.url ?? '';
 		} catch (error) {
 			if (error instanceof Error) Modal.error({ content: error.message });
 		}
