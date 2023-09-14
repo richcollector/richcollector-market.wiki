@@ -9,3 +9,10 @@
 ## 🎉 Performance 
 - 개발자 Performance Tap 활용
 >
+
+## 🎎 console.time
+- `console.time`과 `console.timeEnd`을 이용한 성능 체크
+>console.time("=== 개별 Promise 각각 ===");
+console.timeEnd("=== 개별 Promise 각각 ===");
+
+
