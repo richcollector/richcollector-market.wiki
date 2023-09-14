@@ -1,7 +1,6 @@
 ## Next.js <img src="https://img.shields.io/badge/Next.js-12.1.0-%2361DAFB" />
 
-- 프로젝트가 통계 형식으로, 특정 부분만 다시 그리는 작업이 많을 것 같아서 SPA에 적합한 라이브러리를 고민했습니다.
-- 통계적으로 수치를 보여주는 그래프를 표현하다 보니, 초기 로딩 속도가 걸려도 UI변화에 적합한 React를 선택했습니다.
+- 
 
 ## Eslint <img src="https://img.shields.io/badge/Eslint-8.49.0-%23646CFF" />
 - 문법 규칙을 일관성 있게 작성하고 코드 오류를 최소화 하기 위하여 선택하였습니다.
