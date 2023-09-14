@@ -15,7 +15,7 @@
 - [[🔥 Code-Splitting|Code-Splitting]]
 - [[🎈 Optimistic UI|Optimistic UI]]
 - [[🎀 Image|Image]]
-= [[✨ Layout Shift|Layout Shift]]
+- [[✨ Layout Shift|Layout Shift]]
 
 ## 🎉 Feature Introduction
 
