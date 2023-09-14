@@ -12,7 +12,7 @@
 
 ## 🎎 console.time
 - `console.time`과 `console.timeEnd`을 이용한 성능 체크
->console.time("=== 개별 Promise 각각 ===");
-console.timeEnd("=== 개별 Promise 각각 ===");
+>`console.time("=== 개별 Promise 각각 ===");` `console.timeEnd("=== 개별 Promise 각각 ===");` 같은 내용으로 넣고 이사이에 체크할 코드를 넣어주면, 해당 로직의 처리에 소요 시간을 알 수가 있습니다.
+- Image 업로드 성능체크 할 때 사용 👉 [Image 성능 체크 활용](https://github.com/richcollector/richcollector-market/wiki/Image)
 
 
