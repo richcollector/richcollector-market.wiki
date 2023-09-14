@@ -1,5 +1,3 @@
-### ✨ 프로젝트 설치
-
 #### 🎉 Client
 ---
 - 설치할 폴더 안에서 `git clone https://github.com/richcollector/richcollector-market.git`를 입력합니다.
