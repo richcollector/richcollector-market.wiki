@@ -1,6 +1,6 @@
 ## 🎎 page-speed-insight
 - 도메인 주소로 웹페이지의 성능 점검
->
+>중고마켓 프로젝트는 API문제로 배포를 할 수 없어서, 이 부분의 성능 점검을 하지 못하였지만, 다른 프로젝트에서 진행해볼 예정입니다.
 
 ## 🔥 React Develope Tools
 - React 전용 Performance 확인
