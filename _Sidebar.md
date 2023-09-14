@@ -22,6 +22,6 @@
 - [[🎁 Responsive Site|Responsive Site]]
 - [[🧨 JWT Token|JWT Token]]
 - [[🎃 GraphQl / Recoil|GraphQl / Recoil]]
-- [[💲 Patment|Patment]]
+- [[💲 Payment|Payment]]
 - [[✌️ Floating preview Product|Floating preview Product]]
 - [[🎎 Save Location|Save Location]]
