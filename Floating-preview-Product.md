@@ -1,5 +1,6 @@
 ## ✨ 사용 방식
 - 레이아웃
+>`<FlotiongItem >`을 `<BlankBox>`안에서 position과 sticky를 이용하여 적용하였습니다.
 ```jsx
 export default function Layout(props: ILayoutProps): JSX.Element {
 	const router = useRouter();
@@ -21,6 +22,15 @@ export default function Layout(props: ILayoutProps): JSX.Element {
 		</>
 	);
 }
+```
+- preview Product 저장 방식
+>보안이 중요하지도, 필요하지도 않아서 브라우저가 종료된 상태에서도 전 상품을 볼 수 있도록 localStrage를 이용하였습니다. 
+```jsx
+useEffect(() => {
+	const todayItem: any[] = JSON.parse(localStorage.getItem('toadyItem') ?? '[]');
+	todayItem.push(...todayItem, data?.fetchUseditem);
+	localStorage.setItem('todayItem', JSON.stringify(todayItem));
+}, [data]);
 ```
 
 ## 🤔 Floating preview Product 사용이유
