@@ -10,7 +10,6 @@
 
 - [[🤔 Performance check|Performance check]]
 - [[🎠 Debounce|Debounce]]
-- [[👌 Search|Search]]
 - [[🎊 Memoization|Memoization]]
 - [[🔥 Code-Splitting|Code-Splitting]]
 - [[🎈 Optimistic UI|Optimistic UI]]
