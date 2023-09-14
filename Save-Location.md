@@ -79,6 +79,6 @@ export function useWriteKakaoMapPage({ sellerLocationInput }: IPropsWrite) {
 
 ## 🤔 Kakao Map / Daum Postcode / Local 같이 사용한 이유
 - 세가지 꿀 조합
->Daum Postcode는 한국에서 제일 유명한 주소를 찾는 라이브러리로 거의 필수 사항이였습니다. 주소를 도로명과 지번주소로 검색을 할 수 있으며,  Daum Postcode 자체에서 팝업으로 open과 complete시 이벤트를 할 수 있는 점이 좋았습니다. 하지만, map에는 경도와 위도가 있어야 표시가 가능한데 그 부분을 보완하기 위하여, Local기능을 사용하여 Daum Postcode에서 전달 받은 주소값으로 위도와 경도를 얻었습니다.
+>`Daum Postcode`는 한국에서 제일 유명한 주소를 찾는 라이브러리로 거의 필수 사항이였습니다. 주소를 도로명과 지번주소로 검색을 할 수 있으며,  `Daum Postcode` 자체에서 팝업으로 open과 complete시 이벤트를 할 수 있는 점이 좋았습니다. 하지만, `map`에는 경도와 위도가 있어야 표시가 가능한데 그 부분을 보완하기 위하여, `Local`기능을 사용하여 `Daum Postcode`에서 전달 받은 주소값으로 위도와 경도를 얻었습니다.
 - kakao developers
 >공교롭게도 3가지 모두 kakao에서 제공하는 기능이었습니다. 제가 사용한 기능들 말고도 커스터마이징을 통해 지도를 사용할 수 있는 방식이 많았습니다.
