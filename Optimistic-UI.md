@@ -1,1 +1,1 @@
-Optimistic UI
+#### 좋아요에 적용
