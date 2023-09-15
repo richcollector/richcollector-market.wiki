@@ -18,7 +18,28 @@ const onClickPick = async () => {
 - 적용 후 코드
 >update로 cache에 직접적으로 변화를 주어 빠른 피드백을 받을수 있도록 수정하였습니다.
 ```jsx
-
+const onClickPick = async () => {
+	try {
+		await usedItemPick({
+			variables: { useditemId: String(router.query.board_id) },
+			update: (cache, { data }) => {
+				cache.writeQuery({
+					query: FETCH_USED_ITEM,
+					variables: { boardId: String(router.query.board_id) },
+					data: {
+						fetchUseditem: {
+							_id: String(router.query.board_id),
+							__typename: 'Useditem',
+							pickedCount: data?.toggleUseditemPick,
+						},
+					},
+				});
+			},
+		});
+	} catch (error) {
+		if (error instanceof Error) Modal.error({ content: error.message });
+	}
+};
 ```
 
 - 확인 영상
