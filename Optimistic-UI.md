@@ -46,4 +46,4 @@ const onClickPick = async () => {
 
 |            적용 전    |       적용 후      |
 | :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="before" src="https://github.com/richcollector/richcollector-market/assets/104312779/30178eaa-8ceb-4087-8a99-fba955a1d54b" /> | <img width="600" alt="after" src="https://github.com/richcollector/richcollector-market/assets/104312779/48a3b142-cd37-4be7-a8fa-fb3330debcbb" />|
+| <img width="600" alt="before" src="https://github.com/richcollector/richcollector-market/assets/104312779/d3bbd0df-fd70-4c8c-8147-14e6956a74e6" /> | <img width="600" alt="after" src="https://github.com/richcollector/richcollector-market/assets/104312779/12c58e06-9622-4070-93a9-4ec487f5bea4" />|
