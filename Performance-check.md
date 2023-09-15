@@ -5,7 +5,7 @@
 ## 🔥 React Develope Tools
 - React 전용 Performance 확인
 >이벤트 시 리렌더링 부분을 확인하여, 불필요하게 렌더링 되고 있는 부분을 개선할 수 있었습니다.
-- 좋아요 성능체크 할 때 사용 👉 [좋아요 성능 체크 활용](https://github.com/richcollector/richcollector-market/wiki/Optimistic-UI)
+- 댓글 리렌더링 체크 할 때 사용 👉 [댓글 리렌더링 체크 활용](https://github.com/richcollector/richcollector-market/wiki/Memoization)
 
 ## 🎉 Performance 
 - 개발자 Performance Tap 활용
