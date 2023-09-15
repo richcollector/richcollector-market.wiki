@@ -5,20 +5,10 @@
 ## 🔥 React Develope Tools
 - React 전용 Performance 확인
 >이벤트 시 리렌더링 부분을 확인하여, 불필요하게 렌더링 되고 있는 부분을 개선할 수 있었습니다.
-- 확인 영상
-
-|             녹화    |       확인      |
-| :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="before" src="https://github.com/richcollector/richcollector-market/assets/104312779/30178eaa-8ceb-4087-8a99-fba955a1d54b" /> | <img width="600" alt="after" src="https://github.com/richcollector/richcollector-market/assets/104312779/48a3b142-cd37-4be7-a8fa-fb3330debcbb" />|
 
 ## 🎉 Performance 
 - 개발자 Performance Tap 활용
 >어떤 코드가 시간을 많이 잡아먹는지, netWork 소통이 일어날 때 걸리는 시간 등 전반적인 기능들의 걸리는 시간을 알 수 있었습니다.
-- 확인 영상
-
-|            녹화    |       확인      |
-| :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="before" src="https://github.com/richcollector/richcollector-market/assets/104312779/30178eaa-8ceb-4087-8a99-fba955a1d54b" /> | <img width="600" alt="after" src="https://github.com/richcollector/richcollector-market/assets/104312779/48a3b142-cd37-4be7-a8fa-fb3330debcbb" />|
 
 ## 🎎 console.time
 - `console.time`과 `console.timeEnd`을 이용한 성능 체크
