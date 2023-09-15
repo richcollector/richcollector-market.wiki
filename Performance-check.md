@@ -5,14 +5,14 @@
 ## 🔥 React Develope Tools
 - React 전용 Performance 확인
 >이벤트 시 리렌더링 부분을 확인하여, 불필요하게 렌더링 되고 있는 부분을 개선할 수 있었습니다.
+- 좋아요 성능체크 할 때 사용 👉 [좋아요 성능 체크 활용](https://github.com/richcollector/richcollector-market/wiki/Optimistic-UI)
 
 ## 🎉 Performance 
 - 개발자 Performance Tap 활용
 >어떤 코드가 시간을 많이 잡아먹는지, netWork 소통이 일어날 때 걸리는 시간 등 전반적인 기능들의 걸리는 시간을 알 수 있었습니다.
+- 좋아요 성능체크 할 때 사용 👉 [좋아요 성능 체크 활용](https://github.com/richcollector/richcollector-market/wiki/Optimistic-UI)
 
 ## 🎎 console.time
 - `console.time`과 `console.timeEnd`을 이용한 성능 체크
 >`console.time("=== 개별 Promise 각각 ===");` `console.timeEnd("=== 개별 Promise 각각 ===");` 같은 내용으로 넣고 이사이에 체크할 코드를 넣어주면, 해당 로직의 처리에 소요 시간을 알 수가 있습니다.
 - Image 업로드 성능체크 할 때 사용 👉 [Image 성능 체크 활용](https://github.com/richcollector/richcollector-market/wiki/Image)
-
-
