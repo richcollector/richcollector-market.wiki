@@ -6,12 +6,7 @@
 ## 🎃 로그인 / 회원가입
 |            회원가입    |       로그인     |
 | :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="sign-up" src="https://github.com/richcollector/richcollector-market/assets/104312779/82cd7649-cb05-4f9d-85a2-0de5d68a9978" /> | <img width="600" alt="login" src="https://github.com/richcollector/richcollector-market/assets/104312779/6bc649dc-e992-4bab-8d5e-333375be909d" />|
-
-## 🎠 결제 및 포인트 내역 확인
-|            결제   | 
-| :-------------------------: |
-| <img width="800" alt="before" src="https://github.com/richcollector/richcollector-market/assets/104312779/326c0b5f-462f-4a88-baa8-4e8beeb03b57" /> | 
+| <img width="600" alt="sign-up" src="https://github.com/richcollector/richcollector-market/assets/104312779/82cd7649-cb05-4f9d-85a2-0de5d68a9978" /> | <img width="600" alt="login" src="https://github.com/richcollector/richcollector-market/assets/104312779/6bc649dc-e992-4bab-8d5e-333375be909d" />| 
 
 ## 🎀 중고 상품 등록
 |            상품 등록   | 
