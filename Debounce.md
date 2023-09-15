@@ -23,4 +23,4 @@ asd
 
 |            적용 전    |       적용 후      |
 | :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="before" src="https://github.com/richcollector/richcollector-market/assets/104312779/30178eaa-8ceb-4087-8a99-fba955a1d54b" /> | <img width="600" alt="after" src="https://github.com/richcollector/richcollector-market/assets/104312779/48a3b142-cd37-4be7-a8fa-fb3330debcbb" />|
+| <img width="600" alt="before" src="" /> | <img width="600" alt="after" src="" />|
