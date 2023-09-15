@@ -12,15 +12,3 @@ const onChangeSearch = (event: ChangeEvent<HTMLInputElement>): void => {
 	getDebounce(event.currentTarget.value);
 };
 ```
-
-## ✨ 스크롤 이벤트
-- 과한 이벤트의 발생
->스크롤을 올리고 내리며 발생하는 무수한 이벤트를 `?`를 이용하여 개선하고자 하였습니다. 
-```jsx
-asd
-```
-- 확인 영상
-
-|            적용 전    |       적용 후      |
-| :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="before" src="" /> | <img width="600" alt="after" src="" />|
