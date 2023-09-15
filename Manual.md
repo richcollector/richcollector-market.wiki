@@ -1,7 +1,7 @@
 ## 🎁 베스트 아이템 / 판매 중 상품 / 방금 본 상품
 |            메인 페이지   | 
 | :-------------------------: |
-| <img width="800" alt="main" src="https://github.com/richcollector/richcollector-market/assets/104312779/7345d633-7bc0-43a0-9993-e7633d6efe57" /> | 
+| <img width="500" alt="main" src="https://github.com/richcollector/richcollector-market/assets/104312779/7345d633-7bc0-43a0-9993-e7633d6efe57" /> | 
 
 ## 🎃 로그인 / 회원가입
 |            회원가입    |       로그인     |
