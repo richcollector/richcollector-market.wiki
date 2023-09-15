@@ -1,7 +1,7 @@
 ## 🎁 메인페이지
 |            메인페이지    |       상품 검색     |
 | :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="main" src="https://github.com/richcollector/richcollector-market/assets/104312779/82cd7649-cb05-4f9d-85a2-0de5d68a9978" /> | <img width="600" alt="search" src="https://github.com/richcollector/richcollector-market/assets/104312779/6bc649dc-e992-4bab-8d5e-333375be909d" />| 
+| <img width="600" alt="main" src="https://github.com/richcollector/richcollector-market/assets/104312779/72be2402-cfd5-4142-aa53-6885a44a25a6" /> | <img width="600" alt="search" src="https://github.com/richcollector/richcollector-market/assets/104312779/6bc649dc-e992-4bab-8d5e-333375be909d" />| 
 
 ## 🎃 로그인 / 회원가입
 |            회원가입    |       로그인     |
