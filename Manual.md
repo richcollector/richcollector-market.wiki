@@ -11,7 +11,7 @@
 ## 🧨 중고 상품 등록 / 상세페이지
 |            상품등록    |       상품 상세 페이지   |
 | :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="before" src="https://github.com/richcollector/richcollector-market/assets/104312779/326c0b5f-462f-4a88-baa8-4e8beeb03b57" /> | <img width="600" alt="after" src="https://github.com/richcollector/richcollector-market/assets/104312779/209adf37-5739-432e-8894-056fa41943a3" />|
+| <img width="600" alt="detail" src="https://github.com/richcollector/richcollector-market/assets/104312779/2c4495d5-04fc-46db-a113-09fe556a99a2" /> | <img width="600" alt="write" src="" />|
 
 ## 🔥 댓글과 답글
 |            댓글    |       답글     |
