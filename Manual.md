@@ -16,4 +16,4 @@
 ## 🔥 댓글과 답글
 |            댓글    |       답글     |
 | :-------------------------: | :-----------------------------------------------: |
-| <img width="600" alt="comment" src="https://github.com/richcollector/richcollector-market/assets/104312779/11543d06-c0f8-49ff-ac4a-63d8a823b87f7" /> | <img width="600" alt="recomment" src="https://github.com/richcollector/richcollector-market/assets/104312779/9b403e6c-9c9a-425c-b6fc-9299735256cc" />|
+| <img width="600" alt="comment" src="https://github.com/richcollector/richcollector-market/assets/104312779/a61c41a8-302d-4ac6-bd12-5acb1466d43f" /> | <img width="600" alt="recomment" src="https://github.com/richcollector/richcollector-market/assets/104312779/9b403e6c-9c9a-425c-b6fc-9299735256cc" />|
