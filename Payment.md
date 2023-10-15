@@ -1,3 +1,12 @@
+## 👍 wondow에 존재하지 않는 IMP
+- IMP가 있다는 것을 알려주어 사용가능하게 만들었습니다.
+
+```jsx
+declare const window: typeof globalThis & {
+	IMP: any;
+};
+```
+
 ## ✌️ 안전한 결제
 - impUid를 넘겨주어 2중 점검을 하여 포인트가 등록되도록 설정하였습니다.
 ```jsx
